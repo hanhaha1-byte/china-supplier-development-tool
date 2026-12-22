@@ -8,14 +8,14 @@
 <style>
 :root {
   color-scheme: light dark;
-  --ground: #F6F7F9;
+  --ground: #EFF6FF;
   --card: #FFFFFF;
-  --fill: #F3F4F6;
-  --track: #E3E5E9;
-  --text: #111214;
-  --quiet: #63686F;
-  --faint: #9AA0A8;
-  --key: #000000;
+  --fill: #E5EFFF;
+  --track: #CDDEF7;
+  --text: #102447;
+  --quiet: #465E80;
+  --faint: #61799B;
+  --key: #135BCD;
   --on-key: #FFFFFF;
   --green: #0B6B42;
   --green-bg: #E3F3EB;
@@ -25,20 +25,20 @@
   --red-bg: #FBE8E6;
   --red-solid: #A3261E;
   --on-red-solid: #FFFFFF;
-  --toast-bg: #1F2126;
+  --toast-bg: #103776;
   --toast-fg: #FFFFFF;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --ground: #101114;
-    --card: #1B1D22;
+    --ground: #081529;
+    --card: #112542;
     --fill: rgb(255 255 255 / .07);
     --track: rgb(255 255 255 / .14);
     --text: #F4F5F7;
-    --quiet: #B6BAC4;
-    --faint: #7E8490;
-    --key: #F4F5F7;
-    --on-key: #111214;
+    --quiet: #B3C9EA;
+    --faint: #94AED3;
+    --key: #83BDFF;
+    --on-key: #102447;
     --green: #6EE7A8;
     --green-bg: rgba(52, 211, 153, .16);
     --amber: #F2C063;
@@ -46,12 +46,13 @@
     --red: #FF9E96;
     --red-bg: rgba(255, 120, 110, .16);
     --red-solid: #FF9E96;
-    --on-red-solid: #111214;
+    --on-red-solid: #102447;
     --toast-bg: #F4F5F7;
-    --toast-fg: #111214;
+    --toast-fg: #102447;
   }
 }
 
+h1 { color: var(--key); }
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
@@ -261,7 +262,7 @@ input[type="date"].inp { min-height: 44px; }
 
 /* Hero (1위 추천) */
 .hero {
-  background: #14181F url(_platform/backdrops/j3.jpg) center / cover;
+  background: #142E50 url(_platform/backdrops/j3.jpg) center / cover;
   color: #FFFFFF;
   border-radius: 20px;
   padding: 18px;
